@@ -1,0 +1,2 @@
+# lottoglueck-datenschutz
+Datenschutzbestimmungen
